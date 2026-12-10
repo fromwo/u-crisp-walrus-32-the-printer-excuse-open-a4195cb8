@@ -13,5 +13,5 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 writeFileSync(
   join(OUTPUT_DIR, 'entry.txt'),
-  "My printer prints junk mail flawlessly all week, then jams on the one document that matters — it's not broken, it's holding my boarding pass hostage for a new ink cartridge.",
+  "My printer prints junk mail flawlessly all week, then jams on the one document that matters — it's not broken, it's holding my boarding pass ransom for more ink.",
 );
